@@ -1,0 +1,5 @@
+ig-downloader
+images/
+*.jpg
+*.png
+*.webp
